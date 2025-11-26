@@ -1,0 +1,52 @@
+# ---- Arquivos de ambiente ----
+.env
+*.env
+
+# ---- Backend Python / FastAPI ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Banco SQLite de desenvolvimento
+camiseta_backend/camiseta_bot.db
+
+# Ambientes virtuais
+.venv/
+venv/
+.envrc
+.python-version
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Mypy / Pyright / etc.
+.mypy_cache/
+.pyright/
+
+# Logs
+*.log
+
+# ---- Frontend React / Vite ----
+node_modules/
+dist/
+.vite/
+
+# Arquivos de ambiente do front
+camiseta_frontend/.env
+camiseta_frontend/.env.*
+
+# Logs de Node
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---- Editor / SO ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

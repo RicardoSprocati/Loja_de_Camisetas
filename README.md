@@ -318,26 +318,3 @@ Sinta-se à vontade para:
 * expandir o estoque,
 * criar telas adicionais no frontend,
 * ou usar a mesma arquitetura em outros projetos.
-
-```
-
----
-
-### Explicando rapidinho em português bem simples
-
-- Esse README é o **manual** pra qualquer pessoa que abrir o repo no GitHub.
-- Ele explica:
-  - o que o projeto faz,
-  - onde está o backend e o frontend,
-  - como rodar cada um na máquina,
-  - como configurar `.env`,
-  - como rodar os testes,
-  - e um resumo de como o bot “pensa” na conversa.
-- E **não fala mais de Docker** em lugar nenhum — é tudo via `poetry run` e `npm run dev`.
-
-Se quiser, no próximo passo a gente pode:
-
-- criar um `.env.example` pro backend e outro pro frontend,
-- ou fazer uma checklist final do projeto (o que foi feito, o que seria “extra”).
-::contentReference[oaicite:0]{index=0}
-```

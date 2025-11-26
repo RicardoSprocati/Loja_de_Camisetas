@@ -1,8 +1,3 @@
-
-## Arquivo: `README.md` (na raiz `Loja_de_camiseta`)
-
-Na pasta **Loja_de_camiseta** (onde ficam `camiseta_backend` e `camiseta_frontend`), crie ou substitua o arquivo `README.md` por este:
-
 ````markdown
 # Loja de Camisetas – Chat Bot (FastAPI + React + Gemini)
 
